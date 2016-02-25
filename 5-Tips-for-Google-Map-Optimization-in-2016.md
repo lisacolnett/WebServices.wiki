@@ -1,7 +1,7 @@
 ![](http://trafficinviter.com/wp-content/uploads/2016/01/5-Tips-for-Google-Map-Optimization-in-2016.png)
 
 
-    WHY [GOOGLE PLACES OPTIMIZATION](http://trafficinviter.com/google-places-optimization/)? 
+    WHY [GOOGLE PLACES OPTIMIZATION](http://trafficinviter.com/search-engine-optimization-services/)? 
 
 As experienced, Search Engine Optimization is always been a challenging task for me to achieve results for new B's while setting new Goal,
 1. Better Search Rank
